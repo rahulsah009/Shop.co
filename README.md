@@ -9,7 +9,7 @@ An Ecommerce App in MERN Stack
 Clone the project
 
 ```bash
-  git clone https://github.com/notpankaj/Shop.co.git
+  git clone https://github.com/rahulsah009/Shop.co.git
 ```
 
 Go to the project directory
@@ -30,8 +30,4 @@ Start the server
   npm run start
 ```
 
-## 🔗 Links
 
-#### DM for Contact
-
-[![instagram](https://img.shields.io/badge/INSTAGRAM-C13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/its.not.pankaj/)
